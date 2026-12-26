@@ -64,7 +64,6 @@
           <div style="display:flex; flex-direction:column; gap:0.85rem; margin-bottom:2rem;">
 
             <div class="card contact-card">
-              <span class="cc-icon">✉️</span>
               <div>
                 <p class="cc-label">Email</p>
                 <p class="cc-value"><a href="mailto:foreverscents2010@gmail.com">foreverscents2010@gmail.com</a></p>
@@ -73,7 +72,6 @@
             </div>
 
             <div class="card contact-card">
-              <span class="cc-icon">📦</span>
               <div>
                 <p class="cc-label">Shipping</p>
                 <p class="cc-value">Ships in 5–7 Business Days</p>
@@ -82,7 +80,6 @@
             </div>
 
             <div class="card contact-card">
-              <span class="cc-icon">🌽</span>
               <div>
                 <p class="cc-label">In Person</p>
                 <p class="cc-value">Ottawa Farmer's Market</p>
@@ -91,7 +88,6 @@
             </div>
 
             <div class="card contact-card">
-              <span class="cc-icon">📍</span>
               <div>
                 <p class="cc-label">Location</p>
                 <p class="cc-value">Ottawa, Illinois</p>
@@ -103,7 +99,7 @@
 
           <!-- CUSTOM ORDER CALLOUT -->
           <div style="background:var(--grad); border-radius:var(--radius); padding:1.75rem; color:var(--white);">
-            <h3 style="color:var(--white); font-size:1.2rem; margin-bottom:0.5rem;">✨ Custom Scent Requests</h3>
+            <h3 style="color:var(--white); font-size:1.2rem; margin-bottom:0.5rem;">Custom Scent Requests</h3>
             <p style="color:rgba(255,255,255,0.8); font-size:0.87rem; line-height:1.75; margin-bottom:1.1rem;">
               Don't see the scent you're looking for? We can make it! Just email us with your request to let us know if you want a candle, a wax melt, or both, and we'll work with you to get it exactly right.
             </p>
@@ -153,7 +149,6 @@
 
             </form>
             <div id="form-success" style="display:none; text-align:center; padding:2rem;">
-              <p style="font-size:1.5rem; margin-bottom:0.5rem;">✅</p>
               <h3 style="margin-bottom:0.4rem;">Message Sent!</h3>
               <p style="font-size:0.88rem; color:var(--muted);">Thanks for reaching out. We'll be in touch within 1–2 business days.</p>
             </div>
@@ -175,7 +170,7 @@
       const message = form.message.value;
 
       // Build mailto link
-      const mailtoSubject = encodeURIComponent('Forever Scents Website Inquiry' + (subject ? ' — ' + subject : ''));
+      const mailtoSubject = encodeURIComponent('Forever Scents Website Inquiry' + (subject ? ': ' + subject : ''));
       const mailtoBody    = encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\n${message}`);
       window.location.href = `mailto:foreverscents2010@gmail.com?subject=${mailtoSubject}&body=${mailtoBody}`;
 
